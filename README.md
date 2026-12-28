@@ -1,36 +1,30 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=f00&section=header"/>
-<div align="center">
-  <img height="150" src="https://i.pinimg.com/736x/3a/13/21/3a1321dfcf47824ee06a39bd3d495033.jpg"  />
-</div>
 
-###
+## Isaac Duque
 
-<h1 align="center">Olá! Eu sou Isaac Duque</h1>
+Olá, meu nome é Isaac Duque. Sou estudante de Desenvolvimento de Sistemas e desenvolvedor brasileiro, com interesse em engenharia de software, automação e cibersegurança.
 
-###
+Dedico meu tempo ao desenvolvimento de aplicações web, softwares desktop e soluções digitais. Atualmente, estou aprofundando meus conhecimentos em Python, redes de computadores e segurança da informação.
 
-<h3 align="left">Um estudante de desenvolvimento full stack do brasil👨🏽‍💻</h3>
+#### Tecnologias e ferramentas
 
-###
+![PYTHON](https://img.shields.io/badge/python-000000?style=for-the-badge&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/html5-000000?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/css3-000000?style=for-the-badge&logo=css&logoColor=white)
+![JAVASCRIPT](https://img.shields.io/badge/javascript-000000?style=for-the-badge&logo=javascript&logoColor=white)
+![GIT](https://img.shields.io/badge/git-000000?style=for-the-badge&logo=git&logoColor=white)
+![GITHUB](https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=white)
+![LINUX](https://img.shields.io/badge/linux-000000?style=for-the-badge&logo=linux&logoColor=white)
+![WINDOWS](https://img.shields.io/badge/windows-000000?style=for-the-badge&logoColor=white)
+![VSCODE](https://img.shields.io/badge/visual_studio_code-000000?style=for-the-badge&logoColor=white)
 
-<p align="left">Estudante de Desenvolvimento de Sistemas com conhecimento de lógica de programação e conceitos orientados a objetos. Desenvolve sites usando Python, HTML e CSS, com foco na organização do código e nas melhores práticas.</p>
+#### Atualmente estudando
 
-###
+![CYBERSECURITY](https://img.shields.io/badge/cibersegurança-000000?style=for-the-badge&logo=hackthebox&logoColor=white)
+![NETWORKING](https://img.shields.io/badge/redes_de_computadores-000000?style=for-the-badge&logo=cisco&logoColor=white)
+![KALI](https://img.shields.io/badge/kali_linux-000000?style=for-the-badge&logo=kalilinux&logoColor=white)
+![TRYHACKME](https://img.shields.io/badge/tryhackme-000000?style=for-the-badge&logo=tryhackme&logoColor=white)
 
-<h3 align="left">🤖 My social networks:</h3>
-<p align="left">
-<a href="https://instagram.com/_.baastos" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_.baastos" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/isaac-duque-estrada-bastos-48386622a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="isaac-duque-estrada-bastos-48386622a" height="30" width="40" />
-</p>
+#### Redes sociais
 
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-
-###
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=f00&section=footer"/>
+[![LINKEDIN](https://img.shields.io/badge/Isaac_Duque-000000?style=flat&logoColor=white)](https://linkedin.com/in/isaac-duque-estrada-bastos-48386622a)
+[![INSTAGRAM](https://img.shields.io/badge/_.baastos-000000?style=flat&logo=instagram&logoColor=white)](https://instagram.com/_.baastos)
