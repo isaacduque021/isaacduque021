@@ -1,4 +1,8 @@
 
+<div align="center">
+  <img width="60%" src="https://i.pinimg.com/1200x/f5/06/c7/f506c7d43ae399312e9732221921213f.jpg" />
+</div>
+
 ## Isaac Duque
 
 Olá, meu nome é Isaac Duque. Sou estudante de Desenvolvimento de Sistemas e desenvolvedor brasileiro, com interesse em engenharia de software, automação e cibersegurança.
