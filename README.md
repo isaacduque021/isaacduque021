@@ -30,5 +30,5 @@ Dedico meu tempo ao desenvolvimento de aplicações web, softwares desktop e sol
 
 #### Redes sociais
 
-[![LINKEDIN](https://img.shields.io/badge/Isaac_Duque-000000?style=flat&logoColor=white)](https://linkedin.com/in/isaac-duque-estrada-bastos-48386622a)
+[![LINKEDIN](https://custom-icon-badges.demolab.com/badge/Isaac_Duque-000000?style=flat&logo=linkedin-white&logoColor=white)](https://linkedin.com/in/isaac-duque-estrada-bastos-48386622a)
 [![INSTAGRAM](https://img.shields.io/badge/_.baastos-000000?style=flat&logo=instagram&logoColor=white)](https://instagram.com/_.baastos)
