@@ -1,10 +1,14 @@
-
 <div align="center">
   <img width="60%" src="https://i.pinimg.com/1200x/f5/06/c7/f506c7d43ae399312e9732221921213f.jpg" />
 </div>
 
-## Isaac Duque
+<h1 align="center">Olá, eu sou a Isaac Duque 👨🏾‍💻</h1>
 
+<p align="center">
+Desenvolvedor Back-end • Python • Cibersegurança • Segurança da Informação
+</p>
+
+---
 Olá, meu nome é Isaac Duque. Sou estudante de Desenvolvimento de Sistemas e desenvolvedor brasileiro, com interesse em engenharia de software, automação e cibersegurança.
 
 Dedico meu tempo ao desenvolvimento de aplicações web, softwares desktop e soluções digitais. Atualmente, estou aprofundando meus conhecimentos em Python, redes de computadores e segurança da informação.
